@@ -1,0 +1,14 @@
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.AssemblyInfoInputs.cache
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.AssemblyInfo.cs
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.csproj.CoreCompileInputs.cache
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\bin\Debug\net9.0\my-cli-app.exe
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\bin\Debug\net9.0\my-cli-app.deps.json
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\bin\Debug\net9.0\my-cli-app.runtimeconfig.json
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\bin\Debug\net9.0\my-cli-app.dll
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\bin\Debug\net9.0\my-cli-app.pdb
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.dll
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\refint\my-cli-app.dll
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.pdb
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\my-cli-app.genruntimeconfig.cache
+C:\Users\motlh\OneDrive\Documentos\Projects\diceRollerCLI\my-cli-app\obj\Debug\net9.0\ref\my-cli-app.dll
